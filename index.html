@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Privacy Policy | NUVORA</title>
+
+  <meta name="description"
+        content="Learn how NUVORA collects, uses, protects, and manages your personal information.">
+
+  <meta name="theme-color" content="#0A0F1A">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+  <style>
+    :root {
+      --background: #080D17;
+      --surface: #0E1726;
+      --surface-light: #121F31;
+      --border: rgba(148, 170, 205, 0.13);
+      --text: #EDF3FF;
+      --muted: #A0AEC4;
+      --cyan: #35D5F5;
+      --purple: #8875FF;
+      --gradient: linear-gradient(110deg, #35D5F5, #8875FF);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 110px;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background:
+        radial-gradient(ellipse at 15% 5%, rgba(53,213,245,.10), transparent 35%),
+        radial-gradient(ellipse at 90% 15%, rgba(136,117,255,.11), transparent 35%),
+        var(--background);
+      color: var(--text);
+      line-height: 1.8;
+      min-height: 100vh;
+    }
+
+    a {
+      color: var(--cyan);
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: #A4EEFF;
+    }
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(8, 13, 23, .82);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      max-width: 1200px;
+      margin: auto;
+      padding: 18px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 25px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      color: white;
+    }
+
+    .brand span {
+      background: var(--gradient);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .nav-label {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .hero {
+      max-width: 1100px;
+      margin: auto;
+      padding: 105px 24px 85px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      padding: 8px 17px;
+      border: 1px solid rgba(53,213,245,.25);
+      background: rgba(53,213,245,.07);
+      border-radius: 50px;
+      color: var(--cyan);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 27px;
+    }
+
+    .hero h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(43px, 7vw, 76px);
+      line-height: 1.12;
+      letter-spacing: -3px;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 span {
+      background: var(--gradient);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: auto;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .hero-meta {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 32px;
+    }
+
+    .meta-item {
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.035);
+      padding: 9px 16px;
+      border-radius: 9px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .layout {
+      max-width: 1200px;
+      margin: auto;
+      padding: 0 24px 100px;
+      display: grid;
+      grid-template-columns: 255px minmax(0, 1fr);
+      gap: 32px;
+      align-items: start;
+    }
+
+    .sidebar {
+      position: sticky;
+      top: 95px;
+      border: 1px solid var(--border);
+      background: rgba(14,23,38,.82);
+      border-radius: 17px;
+      padding: 24px 18px;
+    }
+
+    .sidebar h3 {
+      font-size: 11px;
+      letter-spacing: 2px;
+      color: var(--muted);
+      margin: 0 0 17px 10px;
+      text-transform: uppercase;
+    }
+
+    .sidebar a {
+      display: block;
+      color: var(--muted);
+      padding: 9px 11px;
+      margin: 3px 0;
+      font-size: 13px;
+      border-radius: 8px;
+      transition: .2s;
+    }
+
+    .sidebar a:hover {
+      color: var(--cyan);
+      background: rgba(53,213,245,.07);
+    }
+
+    .content {
+      min-width: 0;
+    }
+
+    .intro-card {
+      padding: 30px;
+      border: 1px solid rgba(53,213,245,.19);
+      border-radius: 17px;
+      background: linear-gradient(
+        130deg,
+        rgba(53,213,245,.08),
+        rgba(136,117,255,.08)
+      );
+      margin-bottom: 25px;
+    }
+
+    .intro-card h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 23px;
+      margin-bottom: 10px;
+    }
+
+    .intro-card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .policy-section {
+      padding: 30px;
+      margin-bottom: 18px;
+      background: rgba(14,23,38,.78);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      scroll-margin-top: 100px;
+    }
+
+    .policy-section h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 21px;
+      margin-bottom: 18px;
+      letter-spacing: -.4px;
+    }
+
+    .policy-section h2 span {
+      color: var(--cyan);
+      margin-right: 10px;
+    }
+
+    .policy-section h3 {
+      color: #DCE8FA;
+      font-size: 15px;
+      margin: 23px 0 8px;
+    }
+
+    .policy-section p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 13px;
+    }
+
+    .policy-section ul {
+      padding-left: 22px;
+      margin: 12px 0 18px;
+    }
+
+    .policy-section li {
+      color: var(--muted);
+      font-size: 14px;
+      padding: 4px 0;
+    }
+
+    .policy-section li::marker {
+      color: var(--cyan);
+    }
+
+    .policy-section strong {
+      color: #E7F0FF;
+      font-weight: 600;
+    }
+
+    .contact-card {
+      border: 1px solid rgba(136,117,255,.3);
+      background: linear-gradient(
+        120deg,
+        rgba(53,213,245,.07),
+        rgba(136,117,255,.10)
+      );
+      border-radius: 15px;
+      padding: 32px;
+      margin-top: 25px;
+    }
+
+    .contact-card h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      margin-bottom: 12px;
+    }
+
+    .contact-card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .email {
+      display: inline-block;
+      margin-top: 15px;
+      font-weight: 700;
+      font-size: 16px;
+      overflow-wrap: anywhere;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 24px;
+      text-align: center;
+      background: rgba(5,9,16,.6);
+    }
+
+    footer .brand {
+      font-size: 21px;
+      margin-bottom: 9px;
+    }
+
+    footer p {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .footer-tagline {
+      color: var(--cyan);
+      margin-bottom: 12px;
+      letter-spacing: 1px;
+    }
+
+    @media (max-width: 850px) {
+      .layout {
+        grid-template-columns: 1fr;
+      }
+
+      .sidebar {
+        position: relative;
+        top: 0;
+      }
+
+      .sidebar nav {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 3px;
+      }
+
+      .hero {
+        padding: 75px 24px 60px;
+      }
+    }
+
+    @media (max-width: 550px) {
+      .nav-inner {
+        padding: 15px 19px;
+      }
+
+      .nav-label {
+        font-size: 11px;
+      }
+
+      .hero h1 {
+        letter-spacing: -1.5px;
+      }
+
+      .hero p {
+        font-size: 15px;
+      }
+
+      .layout {
+        padding: 0 14px 65px;
+        gap: 18px;
+      }
+
+      .policy-section,
+      .intro-card,
+      .contact-card {
+        padding: 23px 19px;
+      }
+
+      .sidebar nav {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="navbar">
+  <div class="nav-inner">
+    <a class="brand" href="#">NUV<span>O</span>RA</a>
+    <div class="nav-label">PRIVACY CENTER</div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="eyebrow">Your Privacy Matters</div>
+
+  <h1>Your privacy.<br><span>Your control.</span></h1>
+
+  <p>
+    Transparency matters to us. Learn how NUVORA handles your
+    information, protects your data, and respects your privacy
+    while you connect with others.
+  </p>
+
+  <div class="hero-meta">
+    <div class="meta-item">Effective: December 13, 2026</div>
+    <div class="meta-item">Last updated: December 13, 2026</div>
+    <div class="meta-item">AkhilStudio</div>
+  </div>
+</section>
+
+<main class="layout">
+
+  <aside class="sidebar">
+    <h3>On this page</h3>
+
+    <nav>
+      <a href="#information">01. Information collected</a>
+      <a href="#usage">02. How we use information</a>
+      <a href="#storage">03. Data storage</a>
+      <a href="#sharing">04. Information sharing</a>
+      <a href="#security">05. Data security</a>
+      <a href="#retention">06. Data retention</a>
+      <a href="#deletion">07. Account deletion</a>
+      <a href="#choices">08. Your choices</a>
+      <a href="#children">09. Children's privacy</a>
+      <a href="#international">10. International processing</a>
+      <a href="#third-party">11. Third-party services</a>
+      <a href="#advertising">12. Advertising and analytics</a>
+      <a href="#changes">13. Policy changes</a>
+      <a href="#contact">14. Contact us</a>
+    </nav>
+  </aside>
+
+  <div class="content">
+
+    <div class="intro-card">
+      <h2>Welcome to NUVORA</h2>
+      <p>
+        This Privacy Policy explains how NUVORA ("we", "our", or "us"),
+        developed and published by AkhilStudio, collects, uses, stores,
+        processes, and shares information when you use our mobile
+        application. By using NUVORA, you acknowledge that you have
+        read this Privacy Policy.
+      </p>
+    </div>
+
+    <section class="policy-section" id="information">
+      <h2><span>01</span> Information We Collect</h2>
+
+      <h3>1.1 Account Information</h3>
+      <p>When you register for NUVORA, we collect information necessary to create and manage your account, including:</p>
+      <ul>
+        <li>Email address.</li>
+        <li>Username.</li>
+        <li>Display name.</li>
+        <li>Profile photograph, if provided.</li>
+        <li>Biography, if provided.</li>
+        <li>Authentication and account-related information.</li>
+      </ul>
+      <p>Authentication is provided through Supabase.</p>
+
+      <h3>1.2 Profile and Connection Information</h3>
+      <p>Information processed may include public profile information, connection requests and their statuses, accepted connections, blocked-user information, recent searches, and recently viewed profiles stored by the application.</p>
+      <p>Profile information may be visible to other NUVORA users according to the application's functionality and privacy settings.</p>
+
+      <h3>1.3 Messages and Communications</h3>
+      <p>When you use NUVORA messaging, we process:</p>
+      <ul>
+        <li>Text messages and reply information.</li>
+        <li>Message editing and deletion information.</li>
+        <li>Message reactions.</li>
+        <li>Message timestamps.</li>
+        <li>Delivery and read status.</li>
+        <li>Message forwarding information.</li>
+      </ul>
+      <p>Messages are stored using our backend infrastructure to provide messaging functionality and synchronize conversations. Messages and associated information are shared with the intended conversation participants.</p>
+      <p>NUVORA does not currently advertise its messaging system as end-to-end encrypted. Encrypted local storage does not mean that messages are end-to-end encrypted.</p>
+
+      <h3>1.4 Media and File Attachments</h3>
+      <p>NUVORA allows users to send and receive images, videos, documents, and voice messages.</p>
+      <p>Uploaded files and associated metadata may include file type, MIME type, file size, dimensions, duration, storage location, and timestamps. Media is made available to the relevant conversation participants through the application.</p>
+
+      <h3>1.5 Notification Information</h3>
+      <p>NUVORA uses Firebase Cloud Messaging to provide notifications. We may process Firebase registration tokens, notification delivery information, notification event information, and device-related notification configuration.</p>
+      <p>Notifications may inform you about new messages, connection requests, and accepted connections.</p>
+
+      <h3>1.6 Technical and Application Information</h3>
+      <p>Information necessary to operate the application may include authentication session information, application-related identifiers, and technical information required for service operation, security, and troubleshooting.</p>
+      <p>NUVORA does not currently use third-party advertising or analytics SDKs.</p>
+    </section>
+
+    <section class="policy-section" id="usage">
+      <h2><span>02</span> How We Use Information</h2>
+      <p>We use collected information to:</p>
+      <ul>
+        <li>Create and manage user accounts.</li>
+        <li>Authenticate users.</li>
+        <li>Display and manage user profiles.</li>
+        <li>Enable username-based discovery.</li>
+        <li>Process connection requests and connections.</li>
+        <li>Send and receive messages.</li>
+        <li>Support replies, reactions, editing, deletion, and forwarding.</li>
+        <li>Upload, store, and deliver media attachments.</li>
+        <li>Provide push notifications.</li>
+        <li>Maintain message delivery and read statuses.</li>
+        <li>Enforce privacy and security controls.</li>
+        <li>Detect, investigate, and prevent abuse or unauthorized activity.</li>
+        <li>Process account deactivation and deletion requests.</li>
+        <li>Maintain and improve service reliability.</li>
+      </ul>
+    </section>
+
+    <section class="policy-section" id="storage">
+      <h2><span>03</span> How Information Is Stored</h2>
+
+      <h3>Supabase</h3>
+      <p>We use Supabase for backend services, including authentication, database storage, and file storage. Information associated with accounts, profiles, connections, conversations, messages, and uploaded media may be processed through Supabase infrastructure.</p>
+
+      <h3>Firebase</h3>
+      <p>We use Firebase Cloud Messaging to deliver push notifications. Firebase may process notification-related identifiers and technical information required to provide its services.</p>
+
+      <h3>Local Device Storage</h3>
+      <p>NUVORA stores certain application information locally on your device. Message data may be cached in an encrypted local database using SQLCipher. This helps protect locally stored message information.</p>
+      <p>Removing the application or clearing its local data may remove locally stored information from your device. This does not necessarily delete information stored on our backend servers.</p>
+    </section>
+
+    <section class="policy-section" id="sharing">
+      <h2><span>04</span> How We Share Information</h2>
+      <p><strong>We do not sell your personal information.</strong></p>
+
+      <p><strong>With other NUVORA users:</strong> Profile information, messages, and media are made available to other users as necessary for the features you use, including conversations and connections.</p>
+
+      <p><strong>With service providers:</strong> We use Supabase and Google Firebase to provide backend, authentication, storage, and notification services. These providers process information as necessary to provide their services.</p>
+
+      <p><strong>For safety and legal purposes:</strong> Information may be disclosed when reasonably necessary to investigate abuse, enforce our policies, protect users, comply with applicable laws, or respond to valid legal requests.</p>
+
+      <p>We do not currently integrate advertising networks or third-party advertising SDKs.</p>
+    </section>
+
+    <section class="policy-section" id="security">
+      <h2><span>05</span> Data Security</h2>
+      <p>We use reasonable technical and organizational measures designed to protect information processed through NUVORA.</p>
+      <ul>
+        <li>Backend access controls and database security policies.</li>
+        <li>Secure communication through encrypted network connections.</li>
+        <li>Encrypted local message caching using SQLCipher.</li>
+        <li>Authentication and session-management controls.</li>
+        <li>Access restrictions for stored files and application data.</li>
+      </ul>
+      <p>No method of electronic storage or transmission is completely secure. Therefore, we cannot guarantee absolute security.</p>
+    </section>
+
+    <section class="policy-section" id="retention">
+      <h2><span>06</span> Data Retention</h2>
+      <p>We retain information for as long as necessary to provide NUVORA's services and fulfill legitimate operational, security, and legal requirements.</p>
+      <p>When an account is deleted, we initiate the account-deletion process to remove associated account information and related application data, subject to applicable legal obligations and legitimate security or moderation requirements.</p>
+      <p>Some information may need to be retained temporarily where required by law, for security investigations, or to resolve disputes.</p>
+    </section>
+
+    <section class="policy-section" id="deletion">
+      <h2><span>07</span> Account Deactivation and Deletion</h2>
+      <p>NUVORA provides account deactivation and account deletion functionality.</p>
+      <p>Account deactivation disables the account without necessarily permanently removing its associated information.</p>
+      <p>Account deletion is intended to permanently remove the account and associated data from our services, subject to applicable legal requirements and legitimate retention obligations.</p>
+      <p>To delete your account, use the account deletion option available within NUVORA.</p>
+      <p>For assistance, contact <a href="mailto:srivastavamonty89@gmail.com">srivastavamonty89@gmail.com</a>.</p>
+    </section>
+
+    <section class="policy-section" id="choices">
+      <h2><span>08</span> Your Privacy Choices</h2>
+      <p>Depending on the features available in NUVORA, you may:</p>
+      <ul>
+        <li>Update your profile information.</li>
+        <li>Manage available profile privacy settings.</li>
+        <li>Control your connections.</li>
+        <li>Block other users.</li>
+        <li>Manage notification permissions through your device settings.</li>
+        <li>Request account deletion.</li>
+      </ul>
+      <p>You can contact us if you have questions or requests concerning your personal information.</p>
+    </section>
+
+    <section class="policy-section" id="children">
+      <h2><span>09</span> Children's Privacy</h2>
+      <p>NUVORA is not designed to knowingly collect personal information from children where such collection is prohibited by applicable law.</p>
+      <p>If you believe a child has provided personal information in violation of applicable requirements, please contact us so that we can investigate and take appropriate action.</p>
+    </section>
+
+    <section class="policy-section" id="international">
+      <h2><span>10</span> International Data Processing</h2>
+      <p>Our infrastructure providers may process or store information on servers located in countries other than your country of residence.</p>
+      <p>Where applicable, we take reasonable steps to ensure that information is handled in accordance with relevant data protection requirements.</p>
+    </section>
+
+    <section class="policy-section" id="third-party">
+      <h2><span>11</span> Third-Party Services</h2>
+      <p>NUVORA relies on third-party services to operate certain features.</p>
+      <ul>
+        <li><a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Supabase Privacy Policy</a></li>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+        <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy Information</a></li>
+      </ul>
+      <p>We encourage users to review the privacy practices of these providers.</p>
+    </section>
+
+    <section class="policy-section" id="advertising">
+      <h2><span>12</span> Future Changes to Advertising and Analytics</h2>
+      <p>NUVORA does not currently display advertisements or use third-party advertising SDKs. It also does not currently use third-party analytics SDKs.</p>
+      <p>If these features are introduced in the future, this Privacy Policy will be updated to explain the relevant data collection, processing, and sharing practices.</p>
+    </section>
+
+    <section class="policy-section" id="changes">
+      <h2><span>13</span> Changes to This Privacy Policy</h2>
+      <p>We may update this Privacy Policy when NUVORA's features, services, or legal requirements change.</p>
+      <p>The updated version will be published at the same privacy policy URL, with a revised "Last Updated" date.</p>
+      <p>We encourage users to review this page periodically.</p>
+    </section>
+
+    <section class="contact-card" id="contact">
+      <h2>Questions about your privacy?</h2>
+      <p>
+        If you have questions, concerns, or requests relating to this
+        Privacy Policy or NUVORA's privacy practices, we're here to help.
+      </p>
+
+      <p style="margin-top: 17px;">
+        <strong>Developer:</strong> AkhilStudio<br>
+        <strong>Application:</strong> NUVORA – Beyond Connections
+      </p>
+
+      <a class="email" href="mailto:srivastavamonty89@gmail.com">
+        srivastavamonty89@gmail.com
+      </a>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="brand">NUV<span>O</span>RA</div>
+  <p class="footer-tagline">BEYOND CONNECTIONS.</p>
+  <p>© 2026 AkhilStudio. All rights reserved.</p>
+  <p style="margin-top: 6px;">NUVORA Privacy Policy</p>
+</footer>
+
+</body>
+</html>
