@@ -490,11 +490,38 @@
       <p>NUVORA allows users to send and receive images, videos, documents, and voice messages.</p>
       <p>Uploaded files and associated metadata may include file type, MIME type, file size, dimensions, duration, storage location, and timestamps. Media is made available to the relevant conversation participants through the application.</p>
 
-      <h3>1.5 Notification Information</h3>
+      <h3>1.5 Location Information</h3>
+<p>
+  NUVORA allows users to share a location in a conversation. If you
+  choose to use the location-sharing feature, the application may
+  request access to your device's approximate or precise location.
+</p>
+
+<p>
+  Depending on your device permissions and your selection, location
+  information may include latitude, longitude, and an optional
+  location address. You may also select a location manually using
+  the map or location search functionality.
+</p>
+
+<p>
+  Your location is accessed when you choose to use the location
+  feature. You must confirm and send the selected location before
+  it is shared in a conversation. NUVORA does not use this feature
+  for continuous background location tracking.
+</p>
+
+<p>
+  When you send a location message, the selected location information
+  is processed and stored through our backend infrastructure and
+  made available to the intended conversation participants.
+</p>
+      
+      <h3>1.6 Notification Information</h3>
       <p>NUVORA uses Firebase Cloud Messaging to provide notifications. We may process Firebase registration tokens, notification delivery information, notification event information, and device-related notification configuration.</p>
       <p>Notifications may inform you about new messages, connection requests, and accepted connections.</p>
 
-      <h3>1.6 Technical and Application Information</h3>
+      <h3>1.7 Technical and Application Information</h3>
       <p>Information necessary to operate the application may include authentication session information, application-related identifiers, and technical information required for service operation, security, and troubleshooting.</p>
       <p>NUVORA does not currently use third-party advertising or analytics SDKs.</p>
     </section>
@@ -511,6 +538,7 @@
         <li>Send and receive messages.</li>
         <li>Support replies, reactions, editing, deletion, and forwarding.</li>
         <li>Upload, store, and deliver media attachments.</li>
+        <li>Allow users to select and share their location in conversations when they choose to use the location-sharing feature.</li>
         <li>Provide push notifications.</li>
         <li>Maintain message delivery and read statuses.</li>
         <li>Enforce privacy and security controls.</li>
@@ -538,8 +566,15 @@
       <h2><span>04</span> How We Share Information</h2>
       <p><strong>We do not sell your personal information.</strong></p>
 
-      <p><strong>With other NUVORA users:</strong> Profile information, messages, and media are made available to other users as necessary for the features you use, including conversations and connections.</p>
-
+      <p>
+  <strong>With other NUVORA users:</strong> Profile information,
+  messages, media, and locations you choose to share are made
+  available to other users as necessary for the features you use,
+  including conversations and connections. When you send a location
+  message, its selected coordinates and optional address are shared
+  with the intended conversation participants.
+</p>
+      
       <p><strong>With service providers:</strong> We use Supabase and Google Firebase to provide backend, authentication, storage, and notification services. These providers process information as necessary to provide their services.</p>
 
       <p><strong>For safety and legal purposes:</strong> Information may be disclosed when reasonably necessary to investigate abuse, enforce our policies, protect users, comply with applicable laws, or respond to valid legal requests.</p>
